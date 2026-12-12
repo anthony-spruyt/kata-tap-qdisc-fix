@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/anthony-spruyt/kata-tap-qdisc-fix/compare/v1.0.6...v1.0.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update container image gcr.io/distroless/static to 8ce6dd8 ([#63](https://github.com/anthony-spruyt/kata-tap-qdisc-fix/issues/63)) ([8508a56](https://github.com/anthony-spruyt/kata-tap-qdisc-fix/commit/8508a56154165413392b05c42a7babe49989187c))
+
 ## [1.0.6](https://github.com/anthony-spruyt/kata-tap-qdisc-fix/compare/v1.0.5...v1.0.6) (2026-11-24)
 
 
