@@ -13,7 +13,7 @@ set -euo pipefail
 
 # Pinned in repo-operator (src/groups.yaml, or src/repos.yaml for a per-repo flavor), where Renovate bumps it
 # shellcheck disable=SC2154
-MEGALINTER_IMAGE="ghcr.io/anthony-spruyt/megalinter-go:2.1.11@sha256:8696139d62a9a6d422b7a378266328acb20e7e89d15c98839c9155aca75630cc"
+MEGALINTER_IMAGE="ghcr.io/anthony-spruyt/megalinter-go:2.1.12@sha256:8e5713fa4c2e6325eb7d716cdfb2ec12dc61ce17db2d0fca20a12292ece9a3ae"
 # "all" skips MegaLinter's flavor check, which rejects custom images
 MEGALINTER_FLAVOR="all"
 
